@@ -5,12 +5,14 @@
         id: 1,
 	   img-url: www.imgur.com/slav_defense,
         caption: "famous opening, the slav defense",
+        description: "famous opening, the slav defense",
         authorId: 11,
       },
       2: {
         id: 2,
 	   img-url: www.imgur.com/kings_gambit,
         caption: "famous opening, the king's gambit",
+        description: "famous opening, the king's gambit",
         authorId: 11,
       },
       3: {
