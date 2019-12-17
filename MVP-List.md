@@ -11,36 +11,41 @@
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
-      
-	5.Board and Pins
+    • Secure login feature
+    • Profile pic and bio customizability
+    • Interfacing and construction options with books
+    • Sign up feature
+     
+
+	5.Books and Studies
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
+    • Study button adds to specifically selected books
+    • Book generation feature
       
-       6.Follows
+       6.Reads
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
+    • Generates data association for readers of a player's book to keep up with new moves to study
       
        7.Discover feed on home page
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
+    • Customizes relevant feed for user
       
 	8.Notifications
 
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
+    • Generates notifications for users to see when someone saves their authored moves or reads their books
 
-	9.Private boards
+	9.Secret books
 
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
-
-      10.Likes
-      
-    • Adequate styling
-    • Smooth, bug-free navigation
-    • Adequate and appropriate seeds to demonstrate the feature
+    • Secures privacy of books
