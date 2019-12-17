@@ -25,12 +25,14 @@
     • Book generation feature
       
        6.Reads
+
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
     • Generates data association for readers of a player's book to keep up with new moves to study
       
        7.Discover feed on home page
+
     • Adequate styling
     • Smooth, bug-free navigation
     • Adequate and appropriate seeds to demonstrate the feature
