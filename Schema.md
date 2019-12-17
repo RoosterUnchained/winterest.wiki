@@ -1,3 +1,4 @@
+```
 # Database Schema
 ## users
 
@@ -13,6 +14,7 @@
 
 
 ##move
+
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, primary key     	|
@@ -24,6 +26,7 @@
 | updated_at  	| datetime  	| not null                  	|
 
 ##comment
+
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, primary key     	|
@@ -31,3 +34,4 @@
 | comment     	| string    	| not null                  	|
 | created_at  	| datetime  	| not null                  	|
 | updated_at  	| datetime  	| not null                  	|
+```
