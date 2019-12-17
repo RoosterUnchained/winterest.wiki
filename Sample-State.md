@@ -56,4 +56,5 @@
     gameMoveForm: ["Game move img_url cannot be blank"],
   },
   session: { currentUserId: 25 }
-}```
+}
+```
