@@ -22,8 +22,8 @@ The following routes, defined in App, will render components between NavBar a
             ▪ MoveIndexItem
     • /studies/new
         ◦ MoveForm
-    • /studies/:studyId
+    • /studies/:moveId
         ◦ MoveShow
-    • /studies/:studyId/edit
+    • /studies/:moveId/edit
         ◦ MoveForm
 ```
