@@ -18,6 +18,7 @@
       3: {
         id: 3,
 	   img-url: www.imgur.com/torre_attack,
+        caption: "famous opening, the torre attack",
         body: "famous opening, the torre attack",
         authorId: 11,
       }
