@@ -1,4 +1,4 @@
-Backend Routes
+```Backend Routes
 HTML
     • GET / StaticPagesController#root
 API Endpoints
@@ -22,3 +22,4 @@ comments
 likes
     • POST /api/studies/:study_id/likes - like a study
     • DELETE /api/studies/:study_id/likes - unlike a study
+```
