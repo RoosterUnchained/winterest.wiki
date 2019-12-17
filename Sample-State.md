@@ -29,21 +29,21 @@
       25: {
         id: 25,
         username: "pawnage",
-        authoredStudyIds: [2],
+        studyIds: [2],
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     studies: {
       10: {
-        studentId: 11,
+        bookId: 11,
         moveId: 1,
       },
       11: {
-        studentId: 25,
+        bookId: 25,
         moveId: 1,
       },
       12: {
-        studentId: 25,
+        bookId: 25,
         moveId: 3,
       },
     }
