@@ -54,3 +54,12 @@
 | description 	| string    	| not null                       	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
+
+## read
+
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| integer   	| not null, primary key 	|
+| student_id  	| integer   	| not null, unique      	|
+| teacher_id  	| integer   	| not null, unique      	|
+| created_at  	| datetime  	| not null              	|
