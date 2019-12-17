@@ -1,4 +1,4 @@
-```
+
 # Database Schema
 ## users
 
@@ -13,7 +13,7 @@
 | updated_at      	| datetime  	| not null                  	|
 
 
-##move
+## move
 
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
@@ -25,7 +25,7 @@
 | created_at  	| datetime  	| not null                  	|
 | updated_at  	| datetime  	| not null                  	|
 
-##note
+## note
 
 | column name 	| data type 	| details                   	|
 |-------------	|-----------	|---------------------------	|
@@ -35,7 +35,7 @@
 | created_at  	| datetime  	| not null                  	|
 | updated_at  	| datetime  	| not null                  	|
 
-##study
+## study
 
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
@@ -44,7 +44,7 @@
 | user_id     	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 
-##book 
+## book 
 
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
@@ -54,4 +54,3 @@
 | description 	| string    	| not null                       	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
-```
