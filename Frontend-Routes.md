@@ -14,16 +14,16 @@ The following routes, defined in App, will render components between NavBar a
     • /signup
         ◦ SessionForm
     • /feed
-        ◦ StudyIndex
-            ▪ StudyIndexItem
+        ◦ MoveIndex
+            ▪ MoveIndexItem
     • /users/:userId
         ◦ ProfileComponent
-        ◦ StudyIndex
-            ▪ StudyIndexItem
+        ◦ MoveIndex
+            ▪ MoveIndexItem
     • /studies/new
-        ◦ StudyForm
+        ◦ MoveForm
     • /studies/:studyId
-        ◦ StudyShow
+        ◦ MoveShow
     • /studies/:studyId/edit
-        ◦ StudyForm
+        ◦ MoveForm
 ```
