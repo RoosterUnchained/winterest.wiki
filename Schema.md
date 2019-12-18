@@ -44,7 +44,7 @@
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
-| book_id    	| integer   	| not null, indexed, foreign key 	|
+| move_id    	| integer   	| not null, indexed, foreign key 	|
 | student_id   	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 
@@ -65,5 +65,5 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
 | student_id  	| integer   	| not null, unique      	|
-| teacher_id  	| integer   	| not null, unique      	|
+| book_id  	| integer   	| not null, unique      	|
 | created_at  	| datetime  	| not null              	|
