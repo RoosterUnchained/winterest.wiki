@@ -1,6 +1,6 @@
 
 # Database Schema
-## users
+## user
 
 | column name     	| data type 	| details                   	|
 |-----------------	|-----------	|---------------------------	|
