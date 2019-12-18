@@ -21,9 +21,6 @@ books
 notes
     • POST /api/books/:book_id/:move_id/notes - like a study
     • DELETE /api/books/:book_id/:move_id/notes/:id - unlike a study
-users
-    • GET /api/users - returns the user information of displayed  and for the User Search feature
-    • POST /api/users - sign up
 studies
     • POST /api/books/:book_id/:move_id/studies - study a move and add to book
     • DELETE /api/books/:book_id/:move_id/studies - remove a studied move from book
