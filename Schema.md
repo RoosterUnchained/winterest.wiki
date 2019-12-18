@@ -45,7 +45,7 @@
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | book_id    	| integer   	| not null, indexed, foreign key 	|
-| user_id     	| integer   	| not null, indexed, foreign key 	|
+| student_id   	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 
 ## book 
