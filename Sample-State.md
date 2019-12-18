@@ -1,9 +1,17 @@
 ```{
   entities: {
+    books: {
+     1: {
+       id: 1,
+       title: "madness and mayhem in the game of kings: aggressive openings",
+       description: "aggressive openings",
+       authorId: 11
+      }
+    },
     moves: {
       1: {
         id: 1,
-	   img-url: www.imgur.com/slav_defense,
+	img-url: www.imgur.com/slav_defense,
         caption: "famous opening, the slav defense",
         description: "famous opening, the slav defense",
         authorId: 11,
@@ -27,14 +35,20 @@
       11: {
         id: 11,
         username: "dark_knight_killer",
-        moveIds: [1,2,3],        
+        imgUrl: "https://imgur.com/gallery/yXLMaZa"
       },
       25: {
         id: 25,
         username: "pawnage",
-        studyIds: [2],
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
+    },
+    notes: {
+        id: 6,
+        parentId: 1,
+        authorId: 25,
+        comment: "I've only recently started studying openings, it's been a big 
+                  setback in reaching consistent, higher levels of play, I feel"
     },
     studies: {
       10: {
@@ -50,7 +64,13 @@
         moveId: 3,
       },
     }
+    reads: {
+        id: 4,
+        student_id: 25,
+        teacher_id: 11
+    }
   },
+ 
   ui: {
     loading: true/false
   },
